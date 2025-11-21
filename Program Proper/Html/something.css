@@ -1,0 +1,98 @@
+/* Basic Reset and Box Sizing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body and General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #ebac5a;
+            color: #000000;
+        }
+
+        /* Container to center the layout */
+        .container {
+            width: 80%; /* Takes up 80% of the viewport width */
+            max-width: 1200px; /* Maximum width of 1200px */
+            margin: 0 auto; /* Centers the container horizontally */
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #40b854;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #5cb85c;
+            overflow: hidden; /* Clear floats */
+        }
+
+        nav ul {
+            list-style: none;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline-block;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            background-color: #4cae4c;
+        }
+
+        /* Main Content and Sidebar Layout (Flexbox) */
+        .main-content {
+            display: flex;
+            padding: 20px;
+            text-align: center;
+            font-size: xx-large;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* Main Article Area */
+        main {
+            flex: 3; /* Takes up 3 parts of the available space */
+            padding-right: 20px;
+        }
+
+        /* Sidebar Area */
+        aside {
+            flex: 1; /* Takes up 1 part of the available space */
+            background: #eee;
+            padding: 15px;
+            border-left: 1px solid #ccc;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #be9830;
+            color: #ffffff;
+            text-align: left;
+            font-size: xx-large;
+            padding: 10px 0;
+            clear: both; /* Ensures the footer is below any floated content */
+        }
+        img {
+            size-adjust: 15px;
+        }
